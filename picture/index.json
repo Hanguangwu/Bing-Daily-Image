@@ -1,5 +1,12 @@
 [
   {
+    "filename": "2027-01-01.webp",
+    "date": "2027-01-01",
+    "path": "picture/2027-01-01.webp",
+    "copyright": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)",
+    "url": "https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg"
+  },
+  {
     "filename": "2026-12-31.webp",
     "date": "2026-12-31",
     "path": "picture/2026-12-31.webp",
@@ -201,12 +208,5 @@
     "path": "picture/2026-12-03.webp",
     "copyright": "The historic city of Valletta, Malta (© RudyBalasko/Getty Images)",
     "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg"
-  },
-  {
-    "filename": "2026-12-02.webp",
-    "date": "2026-12-02",
-    "path": "picture/2026-12-02.webp",
-    "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
-    "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg"
   }
 ]
